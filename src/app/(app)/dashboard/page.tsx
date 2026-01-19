@@ -6,7 +6,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { RideForm } from "@/components/ride-form";
-import { GitBranch, Cpu, FileText } from "lucide-react";
+import { Layers, Network, Fuel } from "lucide-react";
 
 export default function DashboardPage() {
   return (
@@ -16,19 +16,19 @@ export default function DashboardPage() {
       </div>
       <div className="space-y-8">
         <InfoCard
-          icon={<GitBranch className="h-6 w-6 text-primary" />}
-          title="Smart Contracts"
-          description="Fares are calculated and payments are processed automatically by smart contracts on the Ethereum network, ensuring fairness and removing intermediaries."
+          icon={<Layers className="h-6 w-6 text-primary" />}
+          title="Programmable Transaction Blocks"
+          description="Fares are calculated and payments are processed using SUI's Programmable Transaction Blocks, allowing for complex, atomic transactions."
         />
         <InfoCard
-          icon={<Cpu className="h-6 w-6 text-primary" />}
-          title="Consensus Mechanism"
-          description="The network is secured by a Proof-of-Stake consensus mechanism, where validators stake ETH to approve transactions, ensuring network integrity."
+          icon={<Network className="h-6 w-6 text-primary" />}
+          title="Delegated Proof-of-Stake"
+          description="The SUI network is secured by a Delegated Proof-of-Stake consensus, ensuring high throughput and low-latency for all transactions."
         />
         <InfoCard
-          icon={<FileText className="h-6 w-6 text-primary" />}
-          title="Gas Fees"
-          description="Every transaction on Ethereum requires a 'gas' fee, paid in ETH. This fee compensates validators for the computational energy required to process and validate transactions."
+          icon={<Fuel className="h-6 w-6 text-primary" />}
+          title="SUI Gas Fees"
+          description="Every transaction on SUI requires a 'gas' fee, paid in SUI. Fees are predictable and low, making micropayments for rides viable."
         />
       </div>
     </div>

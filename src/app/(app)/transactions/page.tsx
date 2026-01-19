@@ -16,7 +16,7 @@ export default function TransactionsPage() {
         </CardTitle>
         <CardDescription>
           A transparent and immutable record of all rides and payments on the
-          distributed ledger.
+          SUI network.
         </CardDescription>
       </CardHeader>
       <CardContent>

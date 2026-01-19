@@ -13,7 +13,7 @@ export default function NodesPage() {
       <div>
         <h1 className="text-2xl font-bold font-headline">Node Network</h1>
         <p className="text-muted-foreground">
-          A distributed network of nodes and validators that secure the D-Ride
+          A distributed network of nodes and validators that secure the SuiPay
           payment system.
         </p>
       </div>

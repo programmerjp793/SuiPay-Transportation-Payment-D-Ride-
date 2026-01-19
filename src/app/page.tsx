@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Wallet, BarChart, GitBranch, ShieldCheck } from 'lucide-react';
+import { Wallet, BarChart, Layers, ShieldCheck } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -20,11 +20,10 @@ export default function LandingPage() {
             strokeLinejoin="round"
             className="h-8 w-8 text-primary"
           >
-            <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
-            <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />
           </svg>
           <h1 className="text-2xl font-bold font-headline text-foreground">
-            D-Ride
+            SuiPay
           </h1>
         </div>
         <nav>
@@ -39,11 +38,11 @@ export default function LandingPage() {
           <div className="absolute inset-0 bg-primary/10 -skew-y-3"></div>
           <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-4xl md:text-6xl font-bold font-headline text-foreground tracking-tight">
-              The Future of Decentralized Ride-Hailing
+              The Future of Transportation Payments
             </h2>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
               Experience seamless, secure, and transparent transportation
-              payments powered by the Ethereum blockchain.
+              payments powered by the SUI blockchain.
             </p>
             <div className="mt-10">
               <Link href="/dashboard">
@@ -57,33 +56,32 @@ export default function LandingPage() {
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h3 className="text-3xl md:text-4xl font-bold font-headline text-foreground">
-                Why D-Ride?
+                Why SuiPay?
               </h3>
               <p className="mt-4 text-lg text-muted-foreground">
-                Leveraging blockchain for a fairer and more efficient payment
-                system.
+                Leveraging the SUI blockchain for a faster, more efficient payment system.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               <FeatureCard
                 icon={<Wallet className="h-8 w-8 text-primary" />}
-                title="Decentralized Payments"
-                description="Pay directly with cryptocurrency from your own wallet. No intermediaries, no hidden fees."
+                title="SUI Native Payments"
+                description="Pay directly with SUI from your own wallet. No intermediaries, no hidden fees."
               />
               <FeatureCard
                 icon={<BarChart className="h-8 w-8 text-primary" />}
-                title="Transparent Ledger"
-                description="Every transaction is recorded on an immutable distributed ledger, ensuring full transparency."
+                title="Transparent SUI Ledger"
+                description="Every transaction is recorded on the SUI ledger, ensuring full transparency and auditability."
               />
               <FeatureCard
-                icon={<GitBranch className="h-8 w-8 text-primary" />}
-                title="Smart Contracts"
-                description="Fares and payments are handled automatically by smart contracts, reducing costs and errors."
+                icon={<Layers className="h-8 w-8 text-primary" />}
+                title="Programmable Transactions"
+                description="Fares are handled by SUI's powerful Programmable Transaction Blocks for complex operations."
               />
               <FeatureCard
                 icon={<ShieldCheck className="h-8 w-8 text-primary" />}
-                title="Enhanced Security"
-                description="Built on Ethereum, your funds and data are protected by robust cryptographic security."
+                title="Secured by SUI"
+                description="Built on SUI, your funds and data are protected by a robust, secure, and scalable network."
               />
             </div>
           </div>
@@ -92,7 +90,7 @@ export default function LandingPage() {
 
       <footer className="bg-muted py-8">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} D-Ride. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} SuiPay. All rights reserved.</p>
         </div>
       </footer>
     </div>

@@ -30,7 +30,7 @@ export function AppHeader() {
     if (pathname.startsWith('/dashboard')) return 'Dashboard';
     if (pathname.startsWith('/transactions')) return 'Transactions';
     if (pathname.startsWith('/nodes')) return 'Nodes & Validators';
-    return 'D-Ride';
+    return 'SuiPay';
   };
 
   return (

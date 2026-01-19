@@ -41,11 +41,10 @@ export function AppSidebar() {
             strokeLinejoin="round"
             className="h-8 w-8 text-primary"
           >
-            <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
-            <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />
           </svg>
           <span className="text-xl font-bold font-headline text-foreground">
-            D-Ride
+            SuiPay
           </span>
         </div>
       </SidebarHeader>
